@@ -8,10 +8,10 @@ export function EmptyScreen() {
     <div className="mx-auto max-w-2xl px-4">
       <div className="flex flex-col gap-2 border bg-background p-8">
         <h1 className="text-lg font-semibold">
-          Welcome to afetis your financial starting line . . .
+          Hi, my name is afetis and I will be your financial starting line . . .
         </h1>
         <p className="leading-normal text-sm">
-          Open source AI chatbot that uses function calling to render relevant
+          I am an AI chatbot that uses function calling to render relevant
           TradingView stock market widgets.{' '}
           <span className="font-muted-foreground">
             Built with{' '}
