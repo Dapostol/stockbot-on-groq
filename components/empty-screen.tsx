@@ -5,7 +5,7 @@ import { IconArrowRight } from '@/components/ui/icons'
 
 export function EmptyScreen() {
   return (
-    <div className="mx-auto max-w-2xl px-4">
+    <div className="mx-auto max-w-2xl px-4 bg-gradient-to-r from-blue-500 to-purple-600">
       <div className="flex flex-col gap-2 border bg-background p-8">
         <h1 className="text-lg font-semibold">
           Hi, my name is afetis and I will be your financial starting line . . .
