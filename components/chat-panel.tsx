@@ -124,7 +124,7 @@ export function ChatPanel({
             ))}
         </div>
 
-        <div className="space-y-4 border-t bg-background px-4 py-2 shadow-lg sm:border md:py-4">
+        <div className="space-y-4 border-t bg-transparent px-4 py-2 shadow-lg sm:border md:py-4">
           <PromptForm input={input} setInput={setInput} />
           <FooterText className="hidden sm:block" />
         </div>
