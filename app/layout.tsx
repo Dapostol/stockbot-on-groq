@@ -58,7 +58,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
             <main
   className="flex flex-col flex-1"
   style={{
-    backgroundImage: "linear-gradient(rgba(0, 0, 20, 0.35), rgba(0, 0, 20, 0.35)), url('/night-world-map.jpg')",
+    backgroundImage: "url('/night-world-map.jpg')",
     backgroundSize: 'cover',
     backgroundPosition: 'center',
     backgroundRepeat: 'no-repeat',
