@@ -62,7 +62,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
     backgroundSize: 'cover',
     backgroundPosition: 'center',
     backgroundRepeat: 'no-repeat',
-    backgroundAttachment: 'fixed'
+     backgroundColor: '#050816'
   }}
 >
   {children}
