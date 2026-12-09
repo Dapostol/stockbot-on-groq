@@ -59,8 +59,8 @@ export default function RootLayout({ children }: RootLayoutProps) {
   className="flex flex-col flex-1"
   style={{
     backgroundImage: "url('/night-world-map.jpg')",
-    backgroundSize: 'cover',
-    backgroundPosition: 'auto',
+    backgroundSize: 'auto',
+    backgroundPosition: 'center',
     backgroundRepeat: 'no-repeat',
      backgroundColor: '#050816'
   }}
