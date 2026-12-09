@@ -60,7 +60,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
   style={{
     backgroundImage: "url('/night-world-map.jpg')",
     backgroundSize: 'auto',
-    backgroundPosition: 'center',
+    backgroundPosition: 'center center',
     backgroundRepeat: 'no-repeat',
      backgroundColor: '#050816'
   }}
