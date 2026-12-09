@@ -80,7 +80,7 @@ export function ChatPanel({
   }, [])
 
   return (
-    <div className="fixed inset-x-0 bottom-0 w-full bg-gradient peer-[[data-state=open]]:group-[]:lg:pl-[250px] peer-[[data-state=open]]:group-[]:xl:pl-[300px]">
+    <div className="fixed inset-x-0 bottom-0 w-full bg-gradient">
       <ButtonScrollToBottom
         isAtBottom={isAtBottom}
         scrollToBottom={scrollToBottom}
