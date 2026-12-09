@@ -56,7 +56,7 @@ export default function RootLayout({ children }: RootLayoutProps) {
           <div className="flex flex-col min-h-screen">
             <Header />
             <main
-  className="flex flex-col flex-1"
+  className="flex flex-1 flex-col"
   style={{
     backgroundImage: "url('/night-world-map.jpg')",
     backgroundSize: 'auto',
